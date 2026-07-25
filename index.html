@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demonstração visual do ATOS — gestão paroquial simples e integrada.">
+  <title>ATOS — Demonstração</title>
+  <link rel="icon" href="assets/atos-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-ribbon" role="status">
+    <span>Ambiente demonstrativo</span>
+    <small>Dados fictícios · nenhuma informação é salva</small>
+  </div>
+
+  <header class="topbar">
+    <button class="icon-button mobile-only" id="menuButton" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <a class="brand" href="#dashboard" data-nav="dashboard" aria-label="ATOS — início">
+      <img src="assets/atos-logo.svg" alt="">
+      <span><strong>ATOS</strong><small>Gestão Paroquial</small></span>
+    </a>
+    <div class="parish">
+      <span class="parish-mark">PA</span>
+      <span><strong>Paróquia de Apresentação</strong><small>Comunidade Modelo</small></span>
+    </div>
+    <div class="top-actions">
+      <button class="icon-button" id="themeButton" aria-label="Alternar tema" title="Alternar tema">☾</button>
+      <button class="profile" data-demo-action>
+        <span class="avatar">AD</span>
+        <span class="profile-copy"><strong>Administrador Demo</strong><small>Acesso demonstrativo</small></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav aria-label="Navegação principal">
+        <p class="nav-label">Principal</p>
+        <a href="#dashboard" class="nav-item active" data-nav="dashboard"><span class="nav-icon">⌂</span>Visão geral</a>
+        <a href="#pessoas" class="nav-item" data-nav="pessoas"><span class="nav-icon">♙</span>Pessoas</a>
+        <a href="#financeiro" class="nav-item" data-nav="financeiro"><span class="nav-icon">$</span>Financeiro</a>
+        <a href="#dizimos" class="nav-item" data-nav="dizimos"><span class="nav-icon">♡</span>Dízimos</a>
+        <a href="#eventos" class="nav-item" data-nav="eventos"><span class="nav-icon">□</span>Eventos</a>
+        <p class="nav-label">Gestão</p>
+        <a href="#administracao" class="nav-item" data-nav="administracao"><span class="nav-icon">⚙</span>Administração</a>
+      </nav>
+      <div class="sidebar-help">
+        <span class="help-icon">?</span>
+        <div><strong>Precisa de ajuda?</strong><small>Central de atendimento</small></div>
+      </div>
+      <p class="powered">powered by <strong>Global BSP</strong></p>
+    </aside>
+
+    <main class="main">
+      <section class="view active" id="dashboard" aria-labelledby="dashboard-title">
+        <div class="page-head">
+          <div><p class="eyebrow">Sexta-feira, 24 de julho</p><h1 id="dashboard-title">Olá, seja bem-vindo 👋</h1><p>Acompanhe os principais números da sua comunidade.</p></div>
+          <button class="primary-button" data-demo-action><span>＋</span> Novo lançamento</button>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric"><div class="metric-icon gold">$</div><div><span>Saldo disponível</span><strong>R$ 18.640,50</strong><small class="positive">↑ 8,4% neste mês</small></div></article>
+          <article class="metric"><div class="metric-icon blue">♙</div><div><span>Pessoas cadastradas</span><strong>428</strong><small>32 famílias ativas</small></div></article>
+          <article class="metric"><div class="metric-icon rose">♡</div><div><span>Dizimistas ativos</span><strong>186</strong><small class="positive">↑ 12 novos</small></div></article>
+          <article class="metric"><div class="metric-icon green">✓</div><div><span>Eventos no mês</span><strong>07</strong><small>3 nos próximos dias</small></div></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="panel chart-panel">
+            <div class="panel-head"><div><h2>Movimentação financeira</h2><p>Entradas e saídas dos últimos 6 meses</p></div><button class="quiet-button" data-demo-action>Últimos 6 meses⌄</button></div>
+            <div class="legend"><span><i class="dot income"></i>Entradas</span><span><i class="dot expense"></i>Saídas</span></div>
+            <div class="chart" aria-label="Gráfico demonstrativo de entradas e saídas">
+              <div class="y-labels"><span>30 mil</span><span>20 mil</span><span>10 mil</span><span>0</span></div>
+              <div class="bars">
+                <div class="bar-group"><i style="--h:54%"></i><b style="--h:35%"></b><span>Fev</span></div>
+                <div class="bar-group"><i style="--h:68%"></i><b style="--h:44%"></b><span>Mar</span></div>
+                <div class="bar-group"><i style="--h:61%"></i><b style="--h:40%"></b><span>Abr</span></div>
+                <div class="bar-group"><i style="--h:78%"></i><b style="--h:46%"></b><span>Mai</span></div>
+                <div class="bar-group"><i style="--h:72%"></i><b style="--h:51%"></b><span>Jun</span></div>
+                <div class="bar-group current"><i style="--h:90%"></i><b style="--h:48%"></b><span>Jul</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel agenda-panel">
+            <div class="panel-head"><div><h2>Próximos eventos</h2><p>Agenda da comunidade</p></div><a href="#eventos" data-nav="eventos">Ver todos</a></div>
+            <div class="event"><time><strong>26</strong><span>JUL</span></time><div><strong>Missa das Famílias</strong><span>19:00 · Igreja Matriz</span></div><i class="event-tag gold-tag">Celebração</i></div>
+            <div class="event"><time><strong>28</strong><span>JUL</span></time><div><strong>Encontro de Catequese</strong><span>14:30 · Salão paroquial</span></div><i class="event-tag blue-tag">Formação</i></div>
+            <div class="event"><time><strong>02</strong><span>AGO</span></time><div><strong>Ação Solidária</strong><span>08:00 · Centro comunitário</span></div><i class="event-tag green-tag">Pastoral</i></div>
+          </article>
+        </div>
+
+        <article class="panel quick-panel">
+          <div class="panel-head"><div><h2>Acessos rápidos</h2><p>As tarefas mais usadas no dia a dia</p></div></div>
+          <div class="quick-grid">
+            <button data-nav="pessoas"><span class="quick-icon blue">＋</span><strong>Cadastrar pessoa</strong><small>Inclua fiéis e familiares</small></button>
+            <button data-nav="financeiro"><span class="quick-icon gold">↗</span><strong>Registrar entrada</strong><small>Dízimos, ofertas e receitas</small></button>
+            <button data-nav="financeiro"><span class="quick-icon rose">↘</span><strong>Registrar despesa</strong><small>Contas e pagamentos</small></button>
+            <button data-nav="eventos"><span class="quick-icon green">□</span><strong>Criar evento</strong><small>Organize a agenda paroquial</small></button>
+          </div>
+        </article>
+      </section>
+
+      <section class="view" id="pessoas" aria-labelledby="pessoas-title">
+        <div class="page-head"><div><p class="eyebrow">Comunidade</p><h1 id="pessoas-title">Pessoas e famílias</h1><p>Uma visão organizada da vida pastoral da comunidade.</p></div><button class="primary-button" data-demo-action>＋ Nova pessoa</button></div>
+        <div class="metrics-grid compact"><article class="metric"><div><span>Total de pessoas</span><strong>428</strong></div></article><article class="metric"><div><span>Famílias</span><strong>132</strong></div></article><article class="metric"><div><span>Aniversariantes</span><strong>18</strong></div></article><article class="metric"><div><span>Cadastros pendentes</span><strong>06</strong></div></article></div>
+        <article class="panel table-panel"><div class="table-tools"><label class="search">⌕<input type="search" placeholder="Buscar por nome ou família"></label><button class="quiet-button" data-demo-action>Filtros</button></div><div class="table-wrap"><table><thead><tr><th>Pessoa</th><th>Família</th><th>Contato</th><th>Participação</th><th>Situação</th></tr></thead><tbody><tr><td><span class="person"><i>AM</i><strong>Ana Martins</strong></span></td><td>Família Martins</td><td>(27) 99999-1001</td><td>Pastoral da Liturgia</td><td><span class="status active-status">Ativo</span></td></tr><tr><td><span class="person"><i>CS</i><strong>Carlos Souza</strong></span></td><td>Família Souza</td><td>(27) 99999-1002</td><td>Ministério de Música</td><td><span class="status active-status">Ativo</span></td></tr><tr><td><span class="person"><i>RL</i><strong>Renata Lima</strong></span></td><td>Família Lima</td><td>(27) 99999-1003</td><td>Catequese</td><td><span class="status pending-status">Revisar</span></td></tr><tr><td><span class="person"><i>JO</i><strong>João Oliveira</strong></span></td><td>Família Oliveira</td><td>(27) 99999-1004</td><td>Pastoral Social</td><td><span class="status active-status">Ativo</span></td></tr></tbody></table></div></article>
+      </section>
+
+      <section class="view" id="financeiro" aria-labelledby="financeiro-title">
+        <div class="page-head"><div><p class="eyebrow">Gestão financeira</p><h1 id="financeiro-title">Financeiro</h1><p>Transparência e organização para cada movimentação.</p></div><button class="primary-button" data-demo-action>＋ Novo lançamento</button></div>
+        <div class="balance-card"><div><span>Saldo consolidado</span><strong>R$ 18.640,50</strong><small>Atualizado agora · dados demonstrativos</small></div><div class="balance-parts"><span><small>Entradas em julho</small><strong class="positive">R$ 27.850,00</strong></span><span><small>Saídas em julho</small><strong class="negative">R$ 14.320,00</strong></span></div></div>
+        <article class="panel table-panel"><div class="panel-head"><div><h2>Últimos lançamentos</h2><p>Movimentações recentes</p></div><button class="quiet-button" data-demo-action>Exportar relatório</button></div><div class="table-wrap"><table><thead><tr><th>Data</th><th>Descrição</th><th>Categoria</th><th>Conta</th><th>Valor</th></tr></thead><tbody><tr><td>24/07/2026</td><td><strong>Contribuições dominicais</strong></td><td>Ofertas</td><td>Caixa principal</td><td class="positive"><strong>+ R$ 2.450,00</strong></td></tr><tr><td>23/07/2026</td><td><strong>Manutenção do salão</strong></td><td>Conservação</td><td>Conta corrente</td><td class="negative"><strong>− R$ 780,00</strong></td></tr><tr><td>22/07/2026</td><td><strong>Dízimos identificados</strong></td><td>Dízimos</td><td>Conta corrente</td><td class="positive"><strong>+ R$ 3.280,00</strong></td></tr><tr><td>20/07/2026</td><td><strong>Materiais de catequese</strong></td><td>Pastoral</td><td>Caixa principal</td><td class="negative"><strong>− R$ 460,00</strong></td></tr></tbody></table></div></article>
+      </section>
+
+      <section class="view" id="dizimos" aria-labelledby="dizimos-title">
+        <div class="page-head"><div><p class="eyebrow">Partilha e compromisso</p><h1 id="dizimos-title">Dízimos</h1><p>Acompanhe as contribuições com acolhimento e clareza.</p></div><button class="primary-button" data-demo-action>＋ Registrar contribuição</button></div>
+        <div class="metrics-grid compact"><article class="metric"><div><span>Recebido no mês</span><strong>R$ 12.480</strong><small class="positive">↑ 6,2%</small></div></article><article class="metric"><div><span>Dizimistas ativos</span><strong>186</strong></div></article><article class="metric"><div><span>Contribuições</span><strong>174</strong></div></article><article class="metric"><div><span>A confirmar</span><strong>12</strong></div></article></div>
+        <article class="panel"><div class="panel-head"><div><h2>Contribuições recentes</h2><p>Exemplo de acompanhamento mensal</p></div></div><div class="contribution-list"><div><span class="person"><i>MF</i><strong>Marina Ferreira<small>24 de julho · PIX</small></strong></span><strong>R$ 150,00</strong><span class="status active-status">Recebido</span></div><div><span class="person"><i>PA</i><strong>Paulo Alves<small>23 de julho · Dinheiro</small></strong></span><strong>R$ 100,00</strong><span class="status active-status">Recebido</span></div><div><span class="person"><i>LC</i><strong>Luciana Costa<small>22 de julho · PIX</small></strong></span><strong>R$ 200,00</strong><span class="status pending-status">Confirmar</span></div></div></article>
+      </section>
+
+      <section class="view" id="eventos" aria-labelledby="eventos-title">
+        <div class="page-head"><div><p class="eyebrow">Agenda pastoral</p><h1 id="eventos-title">Eventos</h1><p>Planeje celebrações, encontros e ações comunitárias.</p></div><button class="primary-button" data-demo-action>＋ Novo evento</button></div>
+        <div class="calendar-strip"><button aria-label="Mês anterior">‹</button><div><strong>Julho de 2026</strong><span>7 eventos programados</span></div><button aria-label="Próximo mês">›</button></div>
+        <div class="event-cards"><article><div class="event-date"><strong>26</strong><span>JUL · DOM</span></div><div><span class="event-tag gold-tag">Celebração</span><h2>Missa das Famílias</h2><p>19:00 · Igreja Matriz</p><small>Equipe de liturgia · 8 participantes</small></div><button data-demo-action>Detalhes</button></article><article><div class="event-date"><strong>28</strong><span>JUL · TER</span></div><div><span class="event-tag blue-tag">Formação</span><h2>Encontro de Catequese</h2><p>14:30 · Salão paroquial</p><small>Catequistas · 24 participantes</small></div><button data-demo-action>Detalhes</button></article><article><div class="event-date"><strong>02</strong><span>AGO · DOM</span></div><div><span class="event-tag green-tag">Pastoral</span><h2>Ação Solidária</h2><p>08:00 · Centro comunitário</p><small>Pastoral Social · 16 voluntários</small></div><button data-demo-action>Detalhes</button></article></div>
+      </section>
+
+      <section class="view" id="administracao" aria-labelledby="administracao-title">
+        <div class="page-head"><div><p class="eyebrow">Configurações</p><h1 id="administracao-title">Administração</h1><p>Personalize o ATOS para a realidade da sua comunidade.</p></div></div>
+        <div class="settings-grid"><button data-demo-action><span class="quick-icon gold">♙</span><div><strong>Usuários e acessos</strong><small>Perfis, funções e permissões</small></div><b>›</b></button><button data-demo-action><span class="quick-icon blue">⌂</span><div><strong>Dados da comunidade</strong><small>Nome, identidade e contatos</small></div><b>›</b></button><button data-demo-action><span class="quick-icon green">$</span><div><strong>Plano financeiro</strong><small>Contas, categorias e centros</small></div><b>›</b></button><button data-demo-action><span class="quick-icon rose">✦</span><div><strong>Pastorais e serviços</strong><small>Grupos e atividades</small></div><b>›</b></button></div>
+        <article class="demo-note"><div>✓</div><div><strong>Este é um ambiente seguro para apresentação</strong><p>Todos os nomes, valores, telefones e eventos exibidos são fictícios. Nenhum botão envia ou armazena informações.</p></div></article>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span>✓</span><div><strong>Ação demonstrativa</strong><small>Nenhuma informação foi salva.</small></div></div>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <script src="app.js"></script>
+</body>
+</html>
