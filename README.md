@@ -6,6 +6,7 @@ Esta é uma demonstração estática do ATOS, criada exclusivamente para apresen
 - Nenhuma informação é enviada ou armazenada.
 - Não contém o backend, o banco de dados ou as regras internas do produto real.
 - O sistema ATOS real permanece no repositório privado `globalbsp/atos`.
+- Inclui uma demonstração mobile separada do **Atos dos Fiéis** em `fieis.html`.
 
 ## Abrir
 
